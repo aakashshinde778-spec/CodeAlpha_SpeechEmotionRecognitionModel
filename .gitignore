@@ -1,18 +1,14 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Python & OS
+__pycache__/
+.DS_Store
 
-# Other files and folders
-.settings/
+# Virtual Environment
+venv/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Notebooks
+.ipynb_checkpoints/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Large Datasets (TESS/RAVDESS etc.)
+data/
+*.zip
+*.tar.gz
